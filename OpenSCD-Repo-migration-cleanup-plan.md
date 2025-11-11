@@ -36,3 +36,4 @@ Note: It is strongly advisable to "Transfer" repositories instead of "Forking" t
 | oscd-action-translate   |                              |                    |          |                         |              |
 | oscd-plugin-template    |                              |                    |          |                         |              |
 | open-scd-wizarding      |                              |                    |          |                         |              |
+| OpenSCD [User wiki](https://github.com/openscd/open-scd/wiki)     |                              |                    |          |                         |              |
