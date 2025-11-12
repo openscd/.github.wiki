@@ -34,6 +34,6 @@ Note: It is strongly advisable to "Transfer" repositories instead of "Forking" t
 | oscd-template-generator |                              | Forked             | noraeb   | OpenEnergyTools         | com-pas      |
 | oscd-publisher          |                              | Moved to CoMPAS, check with Daniel    | noreab   |                         | com-pas             |
 | oscd-action-translate   |                              | Jakob will look into it                   | Jakob Vogeslang         |                         |              |
-| oscd-plugin-template    | Template to build a plug-in, its outdated                             | Can be removed by Sander Jansen                  |          |                         |              |
+| oscd-plugin-template    | Template to build a plug-in, its outdated                             | Can be removed by Sander Jansen                  | Sander Jansen         |                         |              |
 | open-scd-wizarding      |                              | Can be removed by Sander Jansen                     | Sander Jansen         |                         |              |
 | OpenSCD [User wiki](https://github.com/openscd/open-scd/wiki)     |                              | Move to CoMPAS wiki for now, let's discuss how to maintian this is the future later                   |          |                         |              |
