@@ -16,7 +16,7 @@ Note: It is strongly advisable to "Transfer" repositories instead of "Forking" t
 | open-scd                | Current version of OpenSCD   | Archive & update readme.md & Bring archived issues into CoMPAS            |          |                         | CoMPAS       |
 | open-scd-core           | Might be used by Transpower? | Can be archived if Daniel agrees  | Daniel         |                         |              |
 | core                    |                              | Can be archived                   |          |                         |              |
-| ✅ bedrock                 |                              | Tamas can remove it  | Tamas         |                         |              |
+| ✅ bedrock                 |                              | Tamas can remove it  | Tamas (done)        |                         |              |
 | oscd-dialog             |                              | Can be removed by Jakob Vogelsang and depreciation notice on NPM  | Jakob Vogelsang         |                         |              |
 | oscd-filtered-list      |                              | Can be removed by Jakob Vogelsang                   | Jakob Vogelsang         |                         |              |
 | oscd-form-elements      |                              | Can be removed by Sander Jansen                   | Sander Jansen         |                         |              |
