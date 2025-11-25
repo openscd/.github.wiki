@@ -7,33 +7,33 @@ Note: It is strongly advisable to "Transfer" repositories instead of "Forking" t
 | Repo Name               | Description                  | Action to be taken | Assignee | Forked from             | New Location |
 | ----------------------- | ---------------------------- | ------------------ | -------- | ----------------------- | ------------ |
 | .github                 | Organization Repo            | No action needed   | n/a      |                         | n/a          |
-| openscd.github.io       | Demo Repo                    | Distribution with only a plug-in store     |          |                         |              |
-| oscd-scl                | SCL Util Library             |                    |          |                         |              |
+| openscd.github.io       | Demo Repo                    | Distribution with only a plug-in store; Put in the readme: no longer maintained | Stephan or Christian (for next year)  |                         |              |
+| oscd-scl                | SCL Util Library             | Can be removed     | Sander   |                         |              |
 | scl-lib                 | SCL Editing Library          | No action needed   |          | OpenEnergyTools/scl-lib | n/a          |
 | oscd-api                | API Definitions              | No action needed   |          |                         | n/a          |
 | oscd-extensions         | OpenSCD Namespace extensions | No action needed   |          |                         | n/a          |
 | xmlvalidate.js          |                              | No action needed   |          |                         | n/a          |
-| open-scd                | Current version of OpenSCD   | Archive & update readme.md & Bring archived issues into CoMPAS            |          |                         | CoMPAS       |
-| open-scd-core           | Might be used by Transpower? | Can be archived if Daniel agrees  | Daniel         |                         |              |
-| core                    |                              | Can be archived                   |          |                         |              |
-| ✅ bedrock                 |                              | Tamas can remove it  | Tamas (done)        |                         |              |
-| oscd-dialog             |                              | Can be removed by Jakob Vogelsang and depreciation notice on NPM  | Jakob Vogelsang         |                         |              |
-| oscd-filtered-list      |                              | Can be removed by Jakob Vogelsang                   | Jakob Vogelsang         |                         |              |
-| oscd-form-elements      |                              | Can be removed by Sander Jansen                   | Sander Jansen         |                         |              |
-| oscd-action-pane        |                              | Needs to checked Jakob, Can be removed by Jakob Vogelsang                   | Jakob Vogelsang         |                         |              |
-| oscd-tree-grid          |                              | Can be removed by Jakob Vogelsang                    | Jakob Vogelsang         |                         |              |
+| open-scd                | Current version of OpenSCD   | Archive & update readme.md and link to CoMPAS & Bring archived issues into CoMPAS  | Sander         |                         | CoMPAS       |
+| open-scd-core           | Might be used by Transpower? | Can be archived if Daniel agrees  | Jakob Vogelsang         |                         |              |
+| core                    |                              | Can be archived and trigger Tamas                  | Sander         |                         |              |
+| ✅ bedrock              |                           | Tamas can remove it  | Tamas (done)        |                         |              |
+| oscd-dialog             |                              | Remove the repository  | Jakob Vogelsang         |                         |              |
+| oscd-filtered-list      |                              | Can be removed                   | Sander         |                         |              |
+| oscd-form-elements      |                              | Can be removed                   | Sander |                         |              |
+| oscd-action-pane        |                              | Needs to checked Jakob, Can be removed by Jakob Vogelsang | Jakob Vogelsang         |                         |              |
+| oscd-tree-grid          |                              | Can be removed                    | Sander         |                         |              |
 | oscd-action-icon        |                              | Needs to checked Jakob, Can be removed by Jakob Vogelsang                   | Jakob Vogelsang         |                         |              |
 | oscd-finder-list        |                              | Can be removed by Sander Jansen                   | Sander Jansen         |                         |              |
 | oscd-tree               |                              | Can be removed by Sander Jansen                   | Sander Jansen         |                         |              |
 | oscd-component          |                              | Can be removed by Sander Jansen                   | Sander Jansen         |                         |              |
 | oscd-components         |                              | Can be removed by Sander Jansen                   | Sander Jansen         |                         |              |
-| oscd-save               |                              | Need to be check with Daniel and Openenergytools (Jakob)                   |  Jakob Vogelsang        |                         |              |
-| oscd-open               |                              | Need to be check with Daniel and Openenergytools (Jakob)                    | Jakob Vogelsang         |                         |              |
+| oscd-save               |                              | Archive  / Need to be check with Daniel and Openenergytools (Jakob)                   |  Sander        |                         |              |
+| oscd-open               |                              | Arhive  / Need to be check with Daniel and Openenergytools (Jakob)                    | Sander         |                         |              |
 | oscd-official-plugins   | Reference for plug-in                    | Needs be be moved to CoMPAS                   | Sander          |                         |              |
-| scl-template-update     |                              | Forked, need to be archived, Jakob needs to check this wheter is is used in open energytools             | noraeb   | OpenEnergyTools         | com-pas      |
-| oscd-template-generator |                              | Forked             | noraeb   | OpenEnergyTools         | com-pas      |
-| oscd-publisher          |                              | Moved to CoMPAS, check with Daniel    | noreab   |                         | com-pas             |
-| oscd-action-translate   |                              | Jakob will look into it                   | Jakob Vogeslang         |                         |              |
-| oscd-plugin-template    | Template to build a plug-in, its outdated                             | Can be removed by Sander Jansen                  | Sander Jansen         |                         |              |
+| scl-template-update     |                              | Can me removed             | Sander   | OpenEnergyTools         | com-pas      |
+| oscd-template-generator |                              | Can be removed             | Sander   | OpenEnergyTools         | com-pas      |
+| oscd-publisher          |                              | Moved to CoMPAS    | noreab   |                         | com-pas             |
+| oscd-action-translate   |                              | Can be removed     | Sander         |                         |              |
+| oscd-plugin-template    | Template to build a plug-in, its outdated | Can be removed by Sander Jansen                  | Sander Jansen         |                         |              |
 | open-scd-wizarding      |                              | Can be removed by Sander Jansen                     | Sander Jansen         |                         |              |
 | OpenSCD [User wiki](https://github.com/openscd/open-scd/wiki)     |                              | Move to CoMPAS wiki for now, let's discuss how to maintian this is the future later                   |          |                         |              |
