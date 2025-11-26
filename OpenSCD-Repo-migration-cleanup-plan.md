@@ -29,10 +29,10 @@ Note: It is strongly advisable to "Transfer" repositories instead of "Forking" t
 | ✅ oscd-components         |                              | Can be removed by Sander Jansen                   | Sander Jansen         |                         |              |
 | ✅ oscd-save               |                              | Archive  / Need to be check with Daniel and Openenergytools (Jakob)                   |  Sander        |                         |              |
 | ✅ oscd-open               |                              | Arhive  / Need to be check with Daniel and Openenergytools (Jakob)                    | Sander         |                         |              |
-| oscd-official-plugins   | Reference for plug-in                    | Needs be be moved to CoMPAS                   | Sander          |                         |              |
+| ✅ oscd-official-plugins   | Reference for plug-in                    | Needs be be moved to CoMPAS                   | Sander          |                         |              |
 | ✅ scl-template-update     |                              | Needs to be checked with Nora (done) | Sander   | OpenEnergyTools         | com-pas      |
 | ✅ oscd-template-generator |                              | Needs to be checked with Nora (done) | Sander   | OpenEnergyTools         | com-pas      |
-| ✅ oscd-publisher          |                              | Moved to CoMPAS    | noreab   |                         | com-pas             |
+| oscd-publisher          |                              | Moved to CoMPAS    | noreab   |                         | com-pas             |
 | ✅ oscd-action-translate   |                              | Can be removed     | Sander         |                         |              |
 | ✅ oscd-plugin-template    | Template to build a plug-in, its outdated | Can be removed by Sander Jansen                  | Sander Jansen         |                         |              |
 | ✅ open-scd-wizarding      |                    | Can be removed by Sander Jansen         | Sander Jansen        |            |              |
