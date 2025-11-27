@@ -39,4 +39,4 @@ Note: It is strongly advisable to "Transfer" repositories instead of "Forking" t
 | ✅ oscd-new      |                    | Can be removed by Sander Jansen         | Sander Jansen        |            |              |
 | ✅ Documentation     |                    | Can be removed by Sander Jansen         | Sander Jansen        |            |              |
 | ✅ .community |                    | Can be removed by Sander Jansen         | Sander Jansen        |            |              |
-| OpenSCD [User wiki](https://github.com/openscd/open-scd/wiki)     |                              | Move to CoMPAS wiki for now, let's discuss how to maintian this is the future later                   |          |                         |              |
+| ✅ OpenSCD [User wiki](https://github.com/openscd/open-scd/wiki)     |                              | Move to CoMPAS-OpenSCD wiki for now, let's discuss how to maintian this is the future later                   |          |                         |              |
