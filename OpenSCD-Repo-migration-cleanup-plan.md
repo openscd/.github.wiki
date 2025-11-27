@@ -13,7 +13,7 @@ Note: It is strongly advisable to "Transfer" repositories instead of "Forking" t
 | oscd-api                | API Definitions              | No action needed   |          |                         | n/a          |
 | oscd-extensions         | OpenSCD Namespace extensions | No action needed   |          |                         | n/a          |
 | xmlvalidate.js          |                              | No action needed   |          |                         | n/a          |
-| open-scd                | Current version of OpenSCD   | Archive & update readme.md and link to CoMPAS & Bring archived issues into CoMPAS  | Sander         |                         | CoMPAS       |
+| ✅ open-scd                | Current version of OpenSCD   | Archive & update readme.md and link to CoMPAS & Bring archived issues into CoMPAS  | Sander         |                         | CoMPAS       |
 | open-scd-core           | Might be used by Transpower? | Can be archived if Daniel agrees  | Jakob Vogelsang         |                         |              |
 | ✅ core                    |                              | Can be archived and trigger Tamas                  | Sander         |                         |              |
 | ✅ bedrock              |                           | Tamas can remove it  | Tamas (done)        |                         |              |
@@ -32,7 +32,7 @@ Note: It is strongly advisable to "Transfer" repositories instead of "Forking" t
 | ✅ oscd-official-plugins   | Reference for plug-in                    | Needs be be moved to CoMPAS                   | Sander          |                         |              |
 | ✅ scl-template-update     |                              | Needs to be checked with Nora (done) | Sander   | OpenEnergyTools         | com-pas      |
 | ✅ oscd-template-generator |                              | Needs to be checked with Nora (done) | Sander   | OpenEnergyTools         | com-pas      |
-| oscd-publisher          |                              | Moved to CoMPAS    | noreab   |                         | com-pas             |
+| ✅ oscd-publisher          |                              | Moved to CoMPAS    | noreab   |                         | com-pas             |
 | ✅ oscd-action-translate   |                              | Can be removed     | Sander         |                         |              |
 | ✅ oscd-plugin-template    | Template to build a plug-in, its outdated | Can be removed by Sander Jansen                  | Sander Jansen         |                         |              |
 | ✅ open-scd-wizarding      |                    | Can be removed by Sander Jansen         | Sander Jansen        |            |              |
